@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-03T18:13:47.879Z",
+ "generatedAt": "2026-12-04T09:43:15.166Z",
  "contract": "0x6b55F32Ea969910838defd03746Ced5E2AE8cB8B",
  "revenue": {
   "totalUsd": 183076.091936006,
@@ -8,22 +8,31 @@
   "unpricedRuns": 0
  },
  "credits": {
-  "totalUsd": 6529.680000000003,
-  "totalCredits": 7575141942,
-  "completedPurchases": 193,
+  "totalUsd": 6557.680000000003,
+  "totalCredits": 7603141942,
+  "completedPurchases": 194,
   "firstPurchaseAt": 1766398192879,
-  "lastPurchaseAt": 1795578173937,
+  "lastPurchaseAt": 1796372631157,
   "byCurrency": {
+   "USDC": {
+    "purchases": 82,
+    "usd": 1330.1799999999998
+   },
    "ALEPH": {
     "purchases": 112,
     "usd": 5227.500000000005
-   },
-   "USDC": {
-    "purchases": 81,
-    "usd": 1302.1799999999998
    }
   },
   "latest": [
+   {
+    "createdAt": 1796372631157,
+    "chain": "ethereum",
+    "currency": "USDC",
+    "provider": "WALLET",
+    "usd": 28,
+    "credits": 28000000,
+    "txHash": "0x9e091fc9879ba51538b4eca80bf6628b69aac3645ba14fbb18a2b918a9dbe5a8"
+   },
    {
     "createdAt": 1795578173937,
     "chain": "ethereum",
@@ -149,20 +158,11 @@
     "usd": 4,
     "credits": 4000000,
     "txHash": "0x66d5e5cacd103089b91c3d1543514455b0abf37a42e4f9b480cd33500352a877"
-   },
-   {
-    "createdAt": 1793961178692,
-    "chain": "ethereum",
-    "currency": "ALEPH",
-    "provider": "WALLET",
-    "usd": 98.52422299999999,
-    "credits": 118229067,
-    "txHash": "0x285a664e4790048913ba03528a249791ed0b58eeadc851ef647c7a1e6f38a8d3"
    }
   ]
  },
  "chain": {
-  "lastScannedBlock": 26551331,
+  "lastScannedBlock": 26555960,
   "deployBlock": 24270182,
   "processingRuns": 39,
   "processedUsd": 183076.091936006,
@@ -1045,6 +1045,12 @@
    "usd": 419.070398,
    "purchases": 18,
    "credits": 488484469
+  },
+  {
+   "month": "2026-12",
+   "usd": 28,
+   "purchases": 1,
+   "credits": 28000000
   }
  ]
 }
