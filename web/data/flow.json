@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-15T12:42:06.997Z",
+ "generatedAt": "2026-12-16T06:35:23.855Z",
  "contract": "0x6b55F32Ea969910838defd03746Ced5E2AE8cB8B",
  "revenue": {
   "totalUsd": 183076.091936006,
@@ -8,12 +8,16 @@
   "unpricedRuns": 0
  },
  "credits": {
-  "totalUsd": 6623.609542000003,
-  "totalCredits": 7679267655,
-  "completedPurchases": 198,
+  "totalUsd": 6643.609542000003,
+  "totalCredits": 7699267655,
+  "completedPurchases": 199,
   "firstPurchaseAt": 1766398192879,
-  "lastPurchaseAt": 1797018072299,
+  "lastPurchaseAt": 1797400272076,
   "byCurrency": {
+   "USDC": {
+    "purchases": 84,
+    "usd": 1363.1799999999998
+   },
    "ALEPH": {
     "purchases": 114,
     "usd": 5278.4808580000035
@@ -21,13 +25,18 @@
    "ETH": {
     "purchases": 1,
     "usd": 1.9486839999999999
-   },
-   "USDC": {
-    "purchases": 83,
-    "usd": 1343.1799999999998
    }
   },
   "latest": [
+   {
+    "createdAt": 1797400272076,
+    "chain": "ethereum",
+    "currency": "USDC",
+    "provider": "WALLET",
+    "usd": 20,
+    "credits": 20000000,
+    "txHash": "0xf3bfe4b2e05150dabd2a001cd34b740ba0ed9c91a127195389f777839ff426ba"
+   },
    {
     "createdAt": 1797018072299,
     "chain": "ethereum",
@@ -153,20 +162,11 @@
     "usd": 23.67661,
     "credits": 28411931,
     "txHash": "0x7f474ddd72f26e35c7c256d583e12afc629dfef4f98a67f00423a503af42f7dd"
-   },
-   {
-    "createdAt": 1794255510761,
-    "chain": "ethereum",
-    "currency": "ALEPH",
-    "provider": "WALLET",
-    "usd": 8.39421,
-    "credits": 10073051,
-    "txHash": "0x43acd82b42daca967a3045c915f2189bf91dde70a72351b7f1b30970ff777f06"
    }
   ]
  },
  "chain": {
-  "lastScannedBlock": 26635766,
+  "lastScannedBlock": 26641119,
   "deployBlock": 24270182,
   "processingRuns": 39,
   "processedUsd": 183076.091936006,
@@ -1052,9 +1052,9 @@
   },
   {
    "month": "2026-12",
-   "usd": 93.929542,
-   "purchases": 5,
-   "credits": 104125713
+   "usd": 113.929542,
+   "purchases": 6,
+   "credits": 124125713
   }
  ]
 }
