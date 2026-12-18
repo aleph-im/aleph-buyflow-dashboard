@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-18T16:16:45.006Z",
+ "generatedAt": "2026-12-18T20:37:34.990Z",
  "contract": "0x6b55F32Ea969910838defd03746Ced5E2AE8cB8B",
  "revenue": {
   "totalUsd": 183076.091936006,
@@ -166,7 +166,7 @@
   ]
  },
  "chain": {
-  "lastScannedBlock": 26658365,
+  "lastScannedBlock": 26659664,
   "deployBlock": 24270182,
   "processingRuns": 39,
   "processedUsd": 183076.091936006,
