@@ -1,10 +1,10 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-24T18:51:34.090Z",
+ "generatedAt": "2026-12-25T06:11:47.027Z",
  "contract": "0x6b55F32Ea969910838defd03746Ced5E2AE8cB8B",
  "revenue": {
-  "totalUsd": 183076.091936006,
-  "alephProcessed": 16449283.897809383,
+  "totalUsd": 183532.26880093594,
+  "alephProcessed": 16493275.897809383,
   "unpricedRuns": 0
  },
  "credits": {
@@ -166,12 +166,12 @@
   ]
  },
  "chain": {
-  "lastScannedBlock": 26702111,
+  "lastScannedBlock": 26705492,
   "deployBlock": 24270182,
-  "processingRuns": 39,
-  "processedUsd": 183076.091936006,
+  "processingRuns": 40,
+  "processedUsd": 183532.26880093594,
   "alephMarketBought": 76138.22780937997,
-  "alephDistributed": 15630386.718332257,
+  "alephDistributed": 15672179.118332257,
   "alephBurned": 0,
   "burnActivated": false,
   "events": [
@@ -954,6 +954,26 @@
     "isStable": false,
     "marketBuy": true,
     "usdValue": 72.94292445213543
+   },
+   {
+    "blockNumber": 26703855,
+    "logIndex": 167,
+    "timestamp": 1798159079000,
+    "txHash": "0xba55bd469fbd23c8c9edb9256b15a97779c478c7f6633f29e9d2d22dfab10147",
+    "token": "0x27702a26126e0b3702af63ee09ac4d1a084ef628",
+    "tokenSymbol": "ALEPH",
+    "sender": "0x723b7df717bf95d99a2004b1a05048d2ce62e258",
+    "amountIn": 43992,
+    "swapAmountIn": 0,
+    "alephReceived": 43992,
+    "alephBurned": 0,
+    "alephToDistribution": 41792.399999999994,
+    "toDevelopers": 2199.6,
+    "toDevelopersToken": "ALEPH",
+    "swapVersion": 0,
+    "isStable": false,
+    "marketBuy": false,
+    "usdValue": 456.1768649299387
    }
   ]
  },
@@ -1054,7 +1074,11 @@
    "month": "2026-12",
    "usd": 127.929542,
    "purchases": 8,
-   "credits": 138125713
+   "credits": 138125713,
+   "processedUsd": 456.1768649299387,
+   "alephBought": 0,
+   "alephDistributed": 41792.399999999994,
+   "alephBurned": 0
   }
  ]
 }
