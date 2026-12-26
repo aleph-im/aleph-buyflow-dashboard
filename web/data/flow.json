@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T06:02:23.015Z",
+ "generatedAt": "2026-12-26T13:17:27.981Z",
  "contract": "0x6b55F32Ea969910838defd03746Ced5E2AE8cB8B",
  "revenue": {
   "totalUsd": 183460.9086175344,
@@ -8,19 +8,19 @@
   "unpricedRuns": 0
  },
  "credits": {
-  "totalUsd": 6658.609542000003,
-  "totalCredits": 7714267655,
-  "completedPurchases": 202,
+  "totalUsd": 6660.343185000002,
+  "totalCredits": 7716348026,
+  "completedPurchases": 203,
   "firstPurchaseAt": 1766398192879,
-  "lastPurchaseAt": 1798220299158,
+  "lastPurchaseAt": 1798287772370,
   "byCurrency": {
+   "ALEPH": {
+    "purchases": 115,
+    "usd": 5280.214501000003
+   },
    "USDC": {
     "purchases": 87,
     "usd": 1378.1799999999998
-   },
-   "ALEPH": {
-    "purchases": 114,
-    "usd": 5278.4808580000035
    },
    "ETH": {
     "purchases": 1,
@@ -28,6 +28,15 @@
    }
   },
   "latest": [
+   {
+    "createdAt": 1798287772370,
+    "chain": "ethereum",
+    "currency": "ALEPH",
+    "provider": "WALLET",
+    "usd": 1.7336429999999998,
+    "credits": 2080371,
+    "txHash": "0x6a6bf8f1db447aef4da9a1d22e0e268807010e148c35e45e4bfc627458f1952b"
+   },
    {
     "createdAt": 1798220299158,
     "chain": "ethereum",
@@ -153,20 +162,11 @@
     "usd": 0.843896,
     "credits": 1012675,
     "txHash": "0x3b0a09cc6dbd32a68eca22fa601a5d7ecf94725b5ff87c8cd7f76f8411dc50c3"
-   },
-   {
-    "createdAt": 1794412589942,
-    "chain": "ethereum",
-    "currency": "ALEPH",
-    "provider": "WALLET",
-    "usd": 37.187086,
-    "credits": 44624503,
-    "txHash": "0xbc3bdbc643adeb0bda9b46776ddd8b8729b6a4ad3c437be22c9261ba102bea42"
    }
   ]
  },
  "chain": {
-  "lastScannedBlock": 26712582,
+  "lastScannedBlock": 26714744,
   "deployBlock": 24270182,
   "processingRuns": 40,
   "processedUsd": 183460.9086175344,
@@ -1072,9 +1072,9 @@
   },
   {
    "month": "2026-12",
-   "usd": 128.929542,
-   "purchases": 9,
-   "credits": 139125713,
+   "usd": 130.663185,
+   "purchases": 10,
+   "credits": 141206084,
    "processedUsd": 384.81668152842025,
    "alephBought": 0,
    "alephDistributed": 41792.399999999994,
