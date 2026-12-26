@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2026-12-26T13:17:27.981Z",
+ "generatedAt": "2026-12-26T18:12:53.163Z",
  "contract": "0x6b55F32Ea969910838defd03746Ced5E2AE8cB8B",
  "revenue": {
   "totalUsd": 183460.9086175344,
@@ -8,15 +8,15 @@
   "unpricedRuns": 0
  },
  "credits": {
-  "totalUsd": 6660.343185000002,
-  "totalCredits": 7716348026,
-  "completedPurchases": 203,
+  "totalUsd": 6724.816640000003,
+  "totalCredits": 7793716171,
+  "completedPurchases": 204,
   "firstPurchaseAt": 1766398192879,
-  "lastPurchaseAt": 1798287772370,
+  "lastPurchaseAt": 1798305524906,
   "byCurrency": {
    "ALEPH": {
-    "purchases": 115,
-    "usd": 5280.214501000003
+    "purchases": 116,
+    "usd": 5344.6879560000025
    },
    "USDC": {
     "purchases": 87,
@@ -28,6 +28,15 @@
    }
   },
   "latest": [
+   {
+    "createdAt": 1798305524906,
+    "chain": "ethereum",
+    "currency": "ALEPH",
+    "provider": "WALLET",
+    "usd": 64.473455,
+    "credits": 77368145,
+    "txHash": "0x2529018ecfdf6546cdaa34efc2cb84524e7fe79f241da45d13eb2c33f3307278"
+   },
    {
     "createdAt": 1798287772370,
     "chain": "ethereum",
@@ -153,20 +162,11 @@
     "usd": 4.50078,
     "credits": 5400935,
     "txHash": "0x886a58b9ad43462af86407eda84c7a5ef3630872a3184b8570e377321ace5fb7"
-   },
-   {
-    "createdAt": 1794856162896,
-    "chain": "ethereum",
-    "currency": "ALEPH",
-    "provider": "WALLET",
-    "usd": 0.843896,
-    "credits": 1012675,
-    "txHash": "0x3b0a09cc6dbd32a68eca22fa601a5d7ecf94725b5ff87c8cd7f76f8411dc50c3"
    }
   ]
  },
  "chain": {
-  "lastScannedBlock": 26714744,
+  "lastScannedBlock": 26716206,
   "deployBlock": 24270182,
   "processingRuns": 40,
   "processedUsd": 183460.9086175344,
@@ -1072,9 +1072,9 @@
   },
   {
    "month": "2026-12",
-   "usd": 130.663185,
-   "purchases": 10,
-   "credits": 141206084,
+   "usd": 195.13663999999997,
+   "purchases": 11,
+   "credits": 218574229,
    "processedUsd": 384.81668152842025,
    "alephBought": 0,
    "alephDistributed": 41792.399999999994,
