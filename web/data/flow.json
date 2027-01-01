@@ -1,22 +1,22 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2027-01-01T08:29:59.742Z",
+ "generatedAt": "2027-01-01T17:34:23.351Z",
  "contract": "0x6b55F32Ea969910838defd03746Ced5E2AE8cB8B",
  "revenue": {
-  "totalUsd": 183526.63032339927,
-  "alephProcessed": 16500975.897809383,
+  "totalUsd": 183706.66299472374,
+  "alephProcessed": 16521848.709349263,
   "unpricedRuns": 0
  },
  "credits": {
-  "totalUsd": 6737.946970000003,
-  "totalCredits": 7807472566,
-  "completedPurchases": 206,
+  "totalUsd": 6749.780794000003,
+  "totalCredits": 7821673154,
+  "completedPurchases": 207,
   "firstPurchaseAt": 1766398192879,
-  "lastPurchaseAt": 1798540195416,
+  "lastPurchaseAt": 1798808669989,
   "byCurrency": {
    "ALEPH": {
-    "purchases": 117,
-    "usd": 5347.818286000002
+    "purchases": 118,
+    "usd": 5359.652110000003
    },
    "USDC": {
     "purchases": 88,
@@ -28,6 +28,15 @@
    }
   },
   "latest": [
+   {
+    "createdAt": 1798808669989,
+    "chain": "ethereum",
+    "currency": "ALEPH",
+    "provider": "WALLET",
+    "usd": 11.833824,
+    "credits": 14200588,
+    "txHash": "0x86f80ef36347ae2de4e8e658d74533b6c952d8d6ced1eb86eb330a405318aca6"
+   },
    {
     "createdAt": 1798540195416,
     "chain": "ethereum",
@@ -153,25 +162,16 @@
     "usd": 2.783807,
     "credits": 3340568,
     "txHash": "0x0719880e9acf60a8b31288174577075bb7a4a7f85505373233fb223fc55128e2"
-   },
-   {
-    "createdAt": 1795557689849,
-    "chain": "ethereum",
-    "currency": "ALEPH",
-    "provider": "WALLET",
-    "usd": 53.766493999999994,
-    "credits": 64519792,
-    "txHash": "0xb7d1167a8df345320a13bfa5ed986079337f183d4388928efcd5d6b873f0ba2e"
    }
   ]
  },
  "chain": {
-  "lastScannedBlock": 26756205,
+  "lastScannedBlock": 26758891,
   "deployBlock": 24270182,
-  "processingRuns": 41,
-  "processedUsd": 183526.63032339927,
-  "alephMarketBought": 76138.22780937997,
-  "alephDistributed": 15679494.118332257,
+  "processingRuns": 43,
+  "processedUsd": 183706.66299472374,
+  "alephMarketBought": 95142.03934926033,
+  "alephDistributed": 15700273.47987214,
   "alephBurned": 0,
   "burnActivated": false,
   "events": [
@@ -994,6 +994,46 @@
     "isStable": false,
     "marketBuy": false,
     "usdValue": 65.72170586484312
+   },
+   {
+    "blockNumber": 26757632,
+    "logIndex": 552,
+    "timestamp": 1798809191000,
+    "txHash": "0x7d34d11ef336a3d620f2bd2978b502322c22b58e00dfed4b02dc94d5fefc7d1f",
+    "token": "0x27702a26126e0b3702af63ee09ac4d1a084ef628",
+    "tokenSymbol": "ALEPH",
+    "sender": "0x723b7df717bf95d99a2004b1a05048d2ce62e258",
+    "amountIn": 1869,
+    "swapAmountIn": 0,
+    "alephReceived": 1869,
+    "alephBurned": 0,
+    "alephToDistribution": 1775.55,
+    "toDevelopers": 93.45,
+    "toDevelopersToken": "ALEPH",
+    "swapVersion": 0,
+    "isStable": false,
+    "marketBuy": false,
+    "usdValue": 14.744944324496094
+   },
+   {
+    "blockNumber": 26758599,
+    "logIndex": 86,
+    "timestamp": 1798820939000,
+    "txHash": "0x74830dddfcddfd219a542b5833b2ebd54a6fc7b26c8255b8c3ea5def3544b38e",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "tokenSymbol": "USDC",
+    "sender": "0x723b7df717bf95d99a2004b1a05048d2ce62e258",
+    "amountIn": 165.287727,
+    "swapAmountIn": 157.023341,
+    "alephReceived": 19003.811539880367,
+    "alephBurned": 0,
+    "alephToDistribution": 19003.811539880367,
+    "toDevelopers": 8.264386,
+    "toDevelopersToken": "USDC",
+    "swapVersion": 4,
+    "isStable": true,
+    "marketBuy": true,
+    "usdValue": 165.287727
    }
   ]
  },
@@ -1098,6 +1138,16 @@
    "processedUsd": 450.53838739326335,
    "alephBought": 0,
    "alephDistributed": 49107.399999999994,
+   "alephBurned": 0
+  },
+  {
+   "month": "2027-01",
+   "usd": 11.833824,
+   "purchases": 1,
+   "credits": 14200588,
+   "processedUsd": 180.03267132449608,
+   "alephBought": 19003.811539880367,
+   "alephDistributed": 20779.361539880367,
    "alephBurned": 0
   }
  ]
