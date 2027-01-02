@@ -1,10 +1,10 @@
 {
  "schemaVersion": 2,
- "generatedAt": "2027-01-01T23:47:36.613Z",
+ "generatedAt": "2027-01-02T06:33:04.744Z",
  "contract": "0x6b55F32Ea969910838defd03746Ced5E2AE8cB8B",
  "revenue": {
-  "totalUsd": 183706.66299472374,
-  "alephProcessed": 16521848.709349263,
+  "totalUsd": 183871.95072272373,
+  "alephProcessed": 16541454.74696861,
   "unpricedRuns": 0
  },
  "credits": {
@@ -166,12 +166,12 @@
   ]
  },
  "chain": {
-  "lastScannedBlock": 26760753,
+  "lastScannedBlock": 26762766,
   "deployBlock": 24270182,
-  "processingRuns": 43,
-  "processedUsd": 183706.66299472374,
-  "alephMarketBought": 95142.03934926033,
-  "alephDistributed": 15700273.47987214,
+  "processingRuns": 44,
+  "processedUsd": 183871.95072272373,
+  "alephMarketBought": 114748.07696860697,
+  "alephDistributed": 15719879.517491486,
   "alephBurned": 0,
   "burnActivated": false,
   "events": [
@@ -1034,6 +1034,26 @@
     "isStable": true,
     "marketBuy": true,
     "usdValue": 165.287727
+   },
+   {
+    "blockNumber": 26761586,
+    "logIndex": 283,
+    "timestamp": 1798857023000,
+    "txHash": "0xc749ebb94acac7acd830809ef0dd1549d00b900670fcdee023679fc040082ce0",
+    "token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+    "tokenSymbol": "USDC",
+    "sender": "0x723b7df717bf95d99a2004b1a05048d2ce62e258",
+    "amountIn": 165.287728,
+    "swapAmountIn": 157.023342,
+    "alephReceived": 19606.03761934664,
+    "alephBurned": 0,
+    "alephToDistribution": 19606.03761934664,
+    "toDevelopers": 8.264386,
+    "toDevelopersToken": "USDC",
+    "swapVersion": 4,
+    "isStable": true,
+    "marketBuy": true,
+    "usdValue": 165.287728
    }
   ]
  },
@@ -1145,9 +1165,9 @@
    "usd": 11.833824,
    "purchases": 1,
    "credits": 14200588,
-   "processedUsd": 180.03267132449608,
-   "alephBought": 19003.811539880367,
-   "alephDistributed": 20779.361539880367,
+   "processedUsd": 345.32039932449607,
+   "alephBought": 38609.84915922701,
+   "alephDistributed": 40385.399159227,
    "alephBurned": 0
   }
  ]
